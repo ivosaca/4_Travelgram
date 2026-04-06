@@ -12,12 +12,6 @@ main img {
     transition: transform 0.3s ease;
 }
 
-main .container branco{
-    width:  500px;
-    height: 500px;
-    background-color: white;
-}
-
 main:has(img:hover) img:not(:hover) {
     opacity: 0.3;
     transition: opacity 0.3s ease;
